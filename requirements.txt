@@ -1,0 +1,12 @@
+# Core service (kept light so CI and the container stay fast).
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+
+# Testing.
+pytest>=8.0
+httpx>=0.27          # required by fastapi.testclient
+
+# Optional LLM backends -- install only the one you use:
+#   pip install anthropic          # TROUBLESHOOTER_LLM_BACKEND=anthropic
+#   pip install transformers torch accelerate   # TROUBLESHOOTER_LLM_BACKEND=transformers

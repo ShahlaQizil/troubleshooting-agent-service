@@ -1,0 +1,15 @@
+{
+  "description": "Labeled evaluation set. Each case maps a realistic problem description to the knowledge-base solution id that retrieval should rank first. acceptable lists ids that are also reasonable matches, used for top-3 scoring.",
+  "cases": [
+    {"query": "My wifi is slow and the internet keeps disconnecting", "expected": "restart_router", "acceptable": ["restart_router", "forget_wifi_network", "reset_network_settings"]},
+    {"query": "There is no connection and the ethernet cable might be loose", "expected": "check_cables", "acceptable": ["check_cables", "restart_router"]},
+    {"query": "My wifi keeps disconnecting and drops every few minutes", "expected": "forget_wifi_network", "acceptable": ["forget_wifi_network", "restart_router", "reset_network_settings"]},
+    {"query": "DNS and IP look wrong, network configuration seems broken", "expected": "reset_network_settings", "acceptable": ["reset_network_settings", "restart_router"]},
+    {"query": "A website is not loading in Chrome", "expected": "clear_browser_cache", "acceptable": ["clear_browser_cache"]},
+    {"query": "No internet at all, looks like an outage in the area", "expected": "isp_contact", "acceptable": ["isp_contact", "restart_router", "reset_network_settings"]},
+    {"query": "The application keeps crashing and freezing", "expected": "update_software", "acceptable": ["update_software", "restart_computer"]},
+    {"query": "My computer is frozen and stuck", "expected": "restart_computer", "acceptable": ["restart_computer", "update_software"]},
+    {"query": "The printer is offline and won't print", "expected": "reinstall_printer_driver", "acceptable": ["reinstall_printer_driver"]},
+    {"query": "Laptop battery drains very fast and dies quickly", "expected": "battery_health_check", "acceptable": ["battery_health_check"]}
+  ]
+}

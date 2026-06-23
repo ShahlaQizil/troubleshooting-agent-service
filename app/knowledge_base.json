@@ -1,0 +1,134 @@
+{
+  "solutions": [
+    {
+      "id": "restart_router",
+      "category": "network",
+      "symptoms": ["slow", "wifi", "internet", "connection", "disconnected", "no signal", "router"],
+      "message": "Restart your router to refresh the connection.",
+      "steps": [
+        "Unplug the router from power",
+        "Wait 30 seconds",
+        "Plug it back in and wait for all lights to turn green"
+      ],
+      "estimated_time_minutes": 2,
+      "base_confidence": 0.7
+    },
+    {
+      "id": "check_cables",
+      "category": "network",
+      "symptoms": ["no connection", "ethernet", "cable", "lan", "internet", "disconnected"],
+      "message": "Make sure all network cables are plugged in firmly.",
+      "steps": [
+        "Locate the ethernet cable on the back of your computer and router",
+        "Unplug both ends and plug them back in until they click",
+        "Check the link lights on the router"
+      ],
+      "estimated_time_minutes": 1,
+      "base_confidence": 0.6
+    },
+    {
+      "id": "reset_network_settings",
+      "category": "network",
+      "symptoms": ["wifi", "network", "ip", "dns", "connection", "internet"],
+      "message": "Reset your network settings to clear bad configuration.",
+      "steps": [
+        "Open Settings > Network & Internet",
+        "Click 'Network reset'",
+        "Restart your computer when prompted"
+      ],
+      "estimated_time_minutes": 5,
+      "base_confidence": 0.5
+    },
+    {
+      "id": "forget_wifi_network",
+      "category": "network",
+      "symptoms": ["wifi", "disconnects", "drops", "keeps disconnecting", "wireless"],
+      "message": "Forget the Wi-Fi network on your device and reconnect.",
+      "steps": [
+        "Open Wi-Fi settings",
+        "Select the network and choose 'Forget'",
+        "Reconnect with the password"
+      ],
+      "estimated_time_minutes": 2,
+      "base_confidence": 0.55
+    },
+    {
+      "id": "clear_browser_cache",
+      "category": "browser",
+      "symptoms": ["browser", "page", "website", "loading", "chrome", "firefox", "edge"],
+      "message": "Clear your browser cache to fix loading issues.",
+      "steps": [
+        "Open your browser settings",
+        "Go to Privacy and Security",
+        "Click 'Clear browsing data' and select 'Cached images and files'"
+      ],
+      "estimated_time_minutes": 2,
+      "base_confidence": 0.55
+    },
+    {
+      "id": "isp_contact",
+      "category": "network",
+      "symptoms": ["no internet", "outage", "connection", "wifi", "internet", "down"],
+      "message": "Contact your Internet Service Provider - there may be an outage in your area.",
+      "steps": [
+        "Find your ISP support number on a recent bill or their website",
+        "Have your account number ready",
+        "Ask if there are any reported outages at your address"
+      ],
+      "estimated_time_minutes": 15,
+      "base_confidence": 0.3
+    },
+    {
+      "id": "update_software",
+      "category": "software",
+      "symptoms": ["crash", "crashing", "freeze", "freezing", "slow", "software", "app", "application"],
+      "message": "Update the software to the latest version - many crashes are fixed in recent updates.",
+      "steps": [
+        "Open the application's Help or About menu",
+        "Click 'Check for updates'",
+        "Install any available update and restart the app"
+      ],
+      "estimated_time_minutes": 5,
+      "base_confidence": 0.6
+    },
+    {
+      "id": "restart_computer",
+      "category": "software",
+      "symptoms": ["crash", "freeze", "slow", "computer", "system", "frozen", "stuck"],
+      "message": "Restart your computer - this clears stuck processes and frees memory.",
+      "steps": [
+        "Save any open work",
+        "Click Start > Power > Restart"
+      ],
+      "estimated_time_minutes": 3,
+      "base_confidence": 0.65
+    },
+    {
+      "id": "reinstall_printer_driver",
+      "category": "hardware",
+      "symptoms": ["printer", "offline", "won't print", "print", "driver"],
+      "message": "Reinstall your printer driver and check the connection.",
+      "steps": [
+        "Open Settings > Devices > Printers & scanners",
+        "Remove the printer",
+        "Download the latest driver from the manufacturer's website",
+        "Add the printer again"
+      ],
+      "estimated_time_minutes": 10,
+      "base_confidence": 0.55
+    },
+    {
+      "id": "battery_health_check",
+      "category": "hardware",
+      "symptoms": ["battery", "drain", "drains", "power", "laptop", "dies fast"],
+      "message": "Lower screen brightness, close background apps, and check battery health.",
+      "steps": [
+        "Lower screen brightness to 50% or below",
+        "Open Task Manager and close apps you aren't using",
+        "Run 'powercfg /batteryreport' in PowerShell to inspect battery health"
+      ],
+      "estimated_time_minutes": 5,
+      "base_confidence": 0.5
+    }
+  ]
+}
