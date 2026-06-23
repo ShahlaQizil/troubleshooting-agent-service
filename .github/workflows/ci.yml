@@ -7,9 +7,6 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: troubleshooting-agent-service
     steps:
       - uses: actions/checkout@v4
 
